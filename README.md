@@ -1,4 +1,16 @@
-# Jarrod R T Cobb · Endless Technologies
+# Hackers hack. I hack hacking.
+
+Independent systems architect · Security engineering · AI infrastructure
+
+Founder of Endless Technologies. Creator of Atlas and Alice.
+
+Building systems that preserve identity, evidence, continuity and accountable authority.
+
+**No permanent king. Open source. Evidence first.** (All fields contain states. All states contain phases. All phases can be a king.)
+
+---
+
+## Jarrod R T Cobb · Endless Technologies
 
 **Independent systems builder | Brisbane, Australia**
 
