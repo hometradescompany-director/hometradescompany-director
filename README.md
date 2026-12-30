@@ -1,4 +1,4 @@
-# Hackers hack. I hack hacking.
+
 
 Independent systems architect · Security engineering · AI infrastructure
 
@@ -76,6 +76,8 @@ Open source is a two-way relationship. Alongside our own projects, we work on ta
 - [IBM Alchemy Logging — PR #835](https://github.com/IBM/alchemy-logging/pull/835): submitted upstream for maintainer review.
 
 A proposal or pull request does not imply acceptance, endorsement or affiliation. Our goal is to contribute useful, reviewable improvements and respect each project's governance.
+
+# Hackers hack. I hack hacking.
 
 ## Let's build something useful
 
