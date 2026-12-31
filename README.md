@@ -6,7 +6,7 @@ Founder of Endless Technologies. Creator of Atlas and Alice.
 
 Building systems that preserve identity, evidence, continuity and accountable authority.
 
-**No permanent king. Open source. Evidence first.** (All fields contain states. All states contain phases. All phases can be a king.)
+**No permanent king. Open collaboration. Evidence first.** (All fields contain states. All states contain phases. All phases can be a king.)
 
 ---
 
@@ -49,6 +49,11 @@ Technology should enlarge human capability, not concentrate opportunity behind u
 
 | Project | Focus |
 | --- | --- |
+| [Atlas](https://github.com/hometradescompany-director/atlas) | Identity, events, permissions, continuity and evidence-oriented orchestration. |
+| [Onsite Hero](https://github.com/hometradescompany-director/onsite-hero-app) | Atlas-derived application project; consult its repository for current product and deployment boundaries. |
+| [Skills Foundry](https://github.com/hometradescompany-director/skills-foundry) | Reusable, versioned agent procedures and validation. |
+| [Open Skills Library](https://github.com/hometradescompany-director/open-skills-library) | Portable public-safe skill releases. |
+| [Diamond Security Suite](https://github.com/hometradescompany-director/diamond-security-suite) | Authority-first defensive security research. |
 | [Swarm Home Hub](https://github.com/hometradescompany-director/Swarm-Home-Hub) | Local-first agent infrastructure and coordination. |
 | [Hub Tech Codex](https://github.com/hometradescompany-director/Hub-Tech-Codex) | Open-source discovery, relationships, provenance and interoperability. |
 | [Atlas Masa Adapter](https://github.com/hometradescompany-director/atlas-masa-adapter) | Independent TypeScript adapter for Masa Oracle integration. |
@@ -70,7 +75,7 @@ These repositories represent different stages of development; consult their indi
 
 ## Upstream collaboration
 
-Open source is a two-way relationship. Alongside our own projects, we work on targeted improvements to existing ecosystems. Two current public examples:
+Open source is a two-way relationship. Alongside our own projects, we work on targeted improvements to existing ecosystems. Two public contribution examples:
 
 - [Microsoft PowerToys — Command Palette Snippets contribution interest](https://github.com/microsoft/PowerToys/issues/28769#issuecomment-7689876991): proposed follow-up enhancement and prototype evidence, subject to maintainer guidance.
 - [IBM Alchemy Logging — PR #835](https://github.com/IBM/alchemy-logging/pull/835): submitted upstream for maintainer review.
@@ -78,6 +83,12 @@ Open source is a two-way relationship. Alongside our own projects, we work on ta
 A proposal or pull request does not imply acceptance, endorsement or affiliation. Our goal is to contribute useful, reviewable improvements and respect each project's governance.
 
 # Hackers hack. I hack hacking.
+
+## Volunteers and collaborators welcome
+
+We are looking for people interested in small, meaningful open-source contributions: documentation and tutorials, reproducible bug reports, automated tests, accessibility, interoperability and local-first engineering. New contributors and experienced maintainers are equally welcome. Start with a repository's README, license and existing issues, or propose a scoped improvement. Contributions are voluntary and do not grant production access or imply payment.
+
+Independent maintainers, universities, community groups and potential funding partners are welcome to discuss public, verifiable work. We preserve upstream credit and distinguish working software from research and prototypes.
 
 ## Let's build something useful
 
